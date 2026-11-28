@@ -127,6 +127,8 @@ const formatCurrency = (v) =>
     maximumFractionDigits: 0,
   }).format(v ?? 0)
 
+  console.log("test push")
+
 watch([startDate, endDate], () => {
   if (step.value === 2) {
     step.value = 1
